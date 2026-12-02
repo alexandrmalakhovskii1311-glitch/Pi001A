@@ -11,6 +11,7 @@ public class Ship {
     public boolean reload = false;
     public static boolean IsVisible;
     public static BufferedImage image;
+    public int hp = 3;
 
     Ship()
     {
